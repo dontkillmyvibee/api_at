@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "2b04854a-aae5-42ab-ac98-7a2b9ab75940",
+    "email": "michelecook@mail.ru",
+    "lastName": "Marquez",
+    "firstName": "Ronald",
+    "middleName": "Lawrence",
+    "phoneNumber": "446-404-1425x26397"
+  }
+}

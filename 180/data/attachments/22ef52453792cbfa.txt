@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "11fb82e5-c50d-48d6-acdd-b03717d86f56",
+    "email": "agarcia@outlook.com",
+    "lastName": "Marquez",
+    "firstName": "Stacey",
+    "middleName": "Rachel",
+    "phoneNumber": "271.971.6182"
+  }
+}

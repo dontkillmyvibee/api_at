@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "663de2e8-6075-4f8d-a53c-83d1e50b8415",
+    "email": "xanderson@gmail.com",
+    "lastName": "Bender",
+    "firstName": "Jade",
+    "middleName": "Patricia",
+    "phoneNumber": "5218966859"
+  }
+}
