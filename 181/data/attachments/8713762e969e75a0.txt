@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "ea89d1fd-cdf1-4111-9011-3467b44149cd",
+    "email": "usmith@icloud.com",
+    "lastName": "King",
+    "firstName": "Kelly",
+    "middleName": "Sara",
+    "phoneNumber": "+1-941-819-8157x0262"
+  }
+}
