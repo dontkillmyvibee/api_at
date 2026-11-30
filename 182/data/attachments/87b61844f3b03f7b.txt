@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "91ec8e38-2f40-4153-a748-6fd11f30e1d0",
+    "email": "peterhuerta@gmail.com",
+    "lastName": "Harris",
+    "firstName": "Alicia",
+    "middleName": "Robert",
+    "phoneNumber": "347-249-2492x7752"
+  }
+}

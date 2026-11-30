@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "4cc21594-d52b-4d5e-9d7f-19ab082fc2a7",
+    "email": "salvarado@mail.ru",
+    "lastName": "Goodman",
+    "firstName": "Robert",
+    "middleName": "George",
+    "phoneNumber": "665-981-9284x566"
+  }
+}
