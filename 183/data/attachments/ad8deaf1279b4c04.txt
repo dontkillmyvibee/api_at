@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "5c56218e-9537-4cf4-8bc5-0aec439e8f48",
+    "email": "vbrown@gmail.com",
+    "lastName": "Brown",
+    "firstName": "Alexander",
+    "middleName": "Shannon",
+    "phoneNumber": "606-294-9509x2400"
+  }
+}
