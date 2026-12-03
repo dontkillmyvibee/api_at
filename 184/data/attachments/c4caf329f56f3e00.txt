@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "6e5f7d18-494f-4671-8569-ac743ddec2ca",
+    "email": "woodcarol@gmail.com",
+    "lastName": "Velasquez",
+    "firstName": "Christine",
+    "middleName": "Anthony",
+    "phoneNumber": "001-382-708-5068x452"
+  }
+}
