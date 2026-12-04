@@ -1,0 +1,5 @@
+curl -X 'POST' \
+     'http://localhost:8003/api/v1/users' \
+     -H 'Accept: */*' \
+     -H 'Content-Type: application/json' \
+     -d '{"email": "yburns@example.com", "lastName": "Smith", "firstName": "Mia", "middleName": "David", "phoneNumber": "001-338-444-4505x64334"}'

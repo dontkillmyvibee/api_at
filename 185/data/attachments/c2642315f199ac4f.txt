@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "4cafddb6-3410-45a2-8efa-220aed17584f",
+    "email": "robertkent@gmail.com",
+    "lastName": "Gomez",
+    "firstName": "Connie",
+    "middleName": "Adam",
+    "phoneNumber": "6816087990"
+  }
+}
