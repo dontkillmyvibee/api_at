@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "8f06163e-6b13-41e0-acc3-b3d2ec12a7e3",
+    "email": "swright@icloud.com",
+    "lastName": "Dean",
+    "firstName": "Robert",
+    "middleName": "Jesus",
+    "phoneNumber": "(412)672-4229x683"
+  }
+}

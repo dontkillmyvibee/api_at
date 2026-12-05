@@ -1,0 +1,5 @@
+Status: 404 Not Found
+
+{
+  "detail": "Get user: [UsersHTTPClient]: {\"detail\":\"User with id 51387e31-608e-448d-8b2a-547a3be4969a not found\"}"
+}
