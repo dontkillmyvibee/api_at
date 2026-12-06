@@ -1,0 +1,12 @@
+INFO     HTTP_CLIENT:base_client.py:26 Send request POST to http://localhost:8003/api/v1/users
+INFO     HTTP_CLIENT:base_client.py:33 Get response "200 OK" from http://localhost:8003/api/v1/users
+INFO     HTTP_CLIENT:base_client.py:26 Send request GET to http://localhost:8003/api/v1/users/76033d4f-bf1b-4622-9048-a85247aca17d
+INFO     HTTP_CLIENT:base_client.py:33 Get response "200 OK" from http://localhost:8003/api/v1/users/76033d4f-bf1b-4622-9048-a85247aca17d
+INFO     BASE_ASSERTIONS:base_assertions.py:11 Check that "Status Code" equals to 200
+INFO     USER_ASSERTIONS:assertions.py:16 Check get user response
+INFO     BASE_ASSERTIONS:base_assertions.py:11 Check that "user_id" equals to 76033d4f-bf1b-4622-9048-a85247aca17d
+INFO     BASE_ASSERTIONS:base_assertions.py:11 Check that "email" equals to amy36@example.com
+INFO     BASE_ASSERTIONS:base_assertions.py:11 Check that "last_name" equals to Gonzalez
+INFO     BASE_ASSERTIONS:base_assertions.py:11 Check that "first_name" equals to Joshua
+INFO     BASE_ASSERTIONS:base_assertions.py:11 Check that "middle_name" equals to Jennifer
+INFO     BASE_ASSERTIONS:base_assertions.py:11 Check that "phone_number" equals to +1-629-870-5463x3690

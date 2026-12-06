@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "d368781f-f514-47b0-b83c-d756a4d3dcd0",
+    "email": "nlawson@gmail.com",
+    "lastName": "Phillips",
+    "firstName": "Timothy",
+    "middleName": "Carolyn",
+    "phoneNumber": "(414)203-0854"
+  }
+}
