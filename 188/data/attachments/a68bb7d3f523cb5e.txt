@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "072fd7bb-b2bb-4d9e-8a1e-ca4a1edc288a",
+    "email": "jadesanchez@gmail.com",
+    "lastName": "Cantu",
+    "firstName": "Stephanie",
+    "middleName": "Andrew",
+    "phoneNumber": "972.815.2061"
+  }
+}
