@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "8bafbb0d-a958-4561-a6c2-f6548813bea0",
+    "email": "michealsantana@icloud.com",
+    "lastName": "Cooper",
+    "firstName": "Bridget",
+    "middleName": "David",
+    "phoneNumber": "569.313.5718"
+  }
+}
