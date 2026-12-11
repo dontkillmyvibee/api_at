@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "6a64f89b-6b4e-44c7-a1a0-7ff94af2a565",
+    "email": "gwendolyngiles@icloud.com",
+    "lastName": "Santos",
+    "firstName": "Luke",
+    "middleName": "Mark",
+    "phoneNumber": "(751)715-0873x8971"
+  }
+}

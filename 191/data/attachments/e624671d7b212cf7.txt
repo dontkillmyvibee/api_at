@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "53e79dbb-2fdd-475b-bd04-bdbf7ab3364b",
+    "email": "zmarquez@gmail.com",
+    "lastName": "Long",
+    "firstName": "Amanda",
+    "middleName": "Rebecca",
+    "phoneNumber": "001-634-869-6897x11587"
+  }
+}
