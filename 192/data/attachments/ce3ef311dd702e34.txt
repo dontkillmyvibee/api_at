@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "8002968f-fb90-44ba-adf9-4ac775a8da2a",
+    "email": "krausealexis@icloud.com",
+    "lastName": "Little",
+    "firstName": "James",
+    "middleName": "Rodney",
+    "phoneNumber": "001-490-733-3965x94717"
+  }
+}

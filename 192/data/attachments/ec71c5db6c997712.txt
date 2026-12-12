@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "8b8c2f3d-ce98-4910-a951-b251a4f0ea36",
+    "email": "smithrachel@gmail.com",
+    "lastName": "Huffman",
+    "firstName": "Nicole",
+    "middleName": "Stacey",
+    "phoneNumber": "(436)202-1360"
+  }
+}
