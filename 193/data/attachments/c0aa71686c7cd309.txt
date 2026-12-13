@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "b0e02c6f-70cf-44c5-a0d2-191af55ef12a",
+    "email": "amy11@gmail.com",
+    "lastName": "Griffin",
+    "firstName": "Julia",
+    "middleName": "Christina",
+    "phoneNumber": "299-389-8668x53250"
+  }
+}
