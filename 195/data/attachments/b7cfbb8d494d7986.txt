@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "e1313ee4-21b9-4860-a3bd-08bfc30e0b86",
+    "email": "briannachristensen@outlook.com",
+    "lastName": "Sutton",
+    "firstName": "Lisa",
+    "middleName": "Michele",
+    "phoneNumber": "+1-866-897-7344x660"
+  }
+}
