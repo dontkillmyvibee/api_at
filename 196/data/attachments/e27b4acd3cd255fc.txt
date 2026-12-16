@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "ebcc386a-1ba0-4a7e-9729-63446e892409",
+    "email": "laurenwood@gmail.com",
+    "lastName": "Soto",
+    "firstName": "Kevin",
+    "middleName": "Andre",
+    "phoneNumber": "771.316.8703"
+  }
+}
