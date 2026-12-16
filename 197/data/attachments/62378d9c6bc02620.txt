@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "dff2e7ec-e30e-49d5-95de-1fccee9af7ac",
+    "email": "josephcurry@gmail.com",
+    "lastName": "Johnson",
+    "firstName": "Kristina",
+    "middleName": "Michelle",
+    "phoneNumber": "001-621-375-3937"
+  }
+}
