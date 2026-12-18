@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "3dd08f39-d36b-40ed-9e01-f37d9e525e21",
+    "email": "racheltaylor@mail.ru",
+    "lastName": "Allen",
+    "firstName": "Joseph",
+    "middleName": "Chad",
+    "phoneNumber": "(958)261-5795x6406"
+  }
+}

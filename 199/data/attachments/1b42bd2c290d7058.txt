@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "07406697-aa98-4dca-a343-d29451398379",
+    "email": "laura11@gmail.com",
+    "lastName": "Goodman",
+    "firstName": "Sharon",
+    "middleName": "Bobby",
+    "phoneNumber": "7016175768"
+  }
+}

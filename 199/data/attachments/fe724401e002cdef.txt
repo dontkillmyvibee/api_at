@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "c8db250a-5ff8-451a-9f7d-c13b0246975c",
+    "email": "mistybarnes@icloud.com",
+    "lastName": "Coleman",
+    "firstName": "Albert",
+    "middleName": "Karen",
+    "phoneNumber": "(688)971-4561x58980"
+  }
+}
