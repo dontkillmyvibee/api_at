@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "e2f785a7-56d8-4a94-81b6-a371ae91ee2d",
+    "email": "rowlandjonathan@outlook.com",
+    "lastName": "Bentley",
+    "firstName": "Crystal",
+    "middleName": "Brian",
+    "phoneNumber": "897-206-2420x590"
+  }
+}

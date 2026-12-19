@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "43bfe018-b51c-48cb-a0ed-6438f56041b1",
+    "email": "gonzalestracey@gmail.com",
+    "lastName": "Moreno",
+    "firstName": "Bernard",
+    "middleName": "Karen",
+    "phoneNumber": "(505)833-5148"
+  }
+}
