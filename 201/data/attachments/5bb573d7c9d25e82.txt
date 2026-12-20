@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "a067dac0-dea2-4f83-9c19-cd42bd60004c",
+    "email": "mariaphillips@gmail.com",
+    "lastName": "Perez",
+    "firstName": "Whitney",
+    "middleName": "Kelly",
+    "phoneNumber": "406-998-4199"
+  }
+}
