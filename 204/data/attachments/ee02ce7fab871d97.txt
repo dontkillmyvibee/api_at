@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "4e5dd4cc-1713-4045-a3ad-4cc1412b932d",
+    "email": "riveradebra@mail.ru",
+    "lastName": "Edwards",
+    "firstName": "Mary",
+    "middleName": "Stephanie",
+    "phoneNumber": "(941)408-6844"
+  }
+}

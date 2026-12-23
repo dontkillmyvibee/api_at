@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "d874623c-3fd5-4390-a970-5dd19a87d1c9",
+    "email": "ashleyford@icloud.com",
+    "lastName": "Vaughan",
+    "firstName": "Tyler",
+    "middleName": "Jerry",
+    "phoneNumber": "934-684-5704x8503"
+  }
+}
