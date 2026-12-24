@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "3ba00109-b6c5-420c-be2e-2708e3e7efce",
+    "email": "fostertrevor@gmail.com",
+    "lastName": "Moore",
+    "firstName": "Rachel",
+    "middleName": "Nancy",
+    "phoneNumber": "(642)535-7879x71852"
+  }
+}
