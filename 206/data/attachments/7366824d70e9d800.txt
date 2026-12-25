@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "87a0625c-a119-4c27-860c-4a8c0c371a1b",
+    "email": "gambledean@gmail.com",
+    "lastName": "Taylor",
+    "firstName": "Eduardo",
+    "middleName": "Abigail",
+    "phoneNumber": "847-841-4021x9260"
+  }
+}

@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "56bea3a8-c5eb-461e-b9d3-ac0fb0e70ca9",
+    "email": "stevengutierrez@icloud.com",
+    "lastName": "Rhodes",
+    "firstName": "Michael",
+    "middleName": "John",
+    "phoneNumber": "001-985-423-6990x24799"
+  }
+}
