@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "69f51113-13ee-4ddd-b8a1-eae95903d8ae",
+    "email": "mark11@example.com",
+    "lastName": "Meza",
+    "firstName": "Meghan",
+    "middleName": "Debra",
+    "phoneNumber": "+1-739-422-6686"
+  }
+}
