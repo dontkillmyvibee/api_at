@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "542e3820-8384-46d5-bfed-1eed7a4d22d3",
+    "email": "qalvarado@gmail.com",
+    "lastName": "Diaz",
+    "firstName": "Lisa",
+    "middleName": "Austin",
+    "phoneNumber": "+1-979-451-1579x06506"
+  }
+}
