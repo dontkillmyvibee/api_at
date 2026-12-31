@@ -1,0 +1,12 @@
+Status: 200 OK
+
+{
+  "user": {
+    "id": "be72eba2-95ce-4037-82fb-9a6d155856a2",
+    "email": "hensondeborah@gmail.com",
+    "lastName": "Morales",
+    "firstName": "Leah",
+    "middleName": "Julie",
+    "phoneNumber": "(301)941-7056x61070"
+  }
+}

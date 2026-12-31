@@ -1,0 +1,3 @@
+curl -X 'GET' \
+     'http://localhost:8003/api/v1/users/f14d6965-4678-4a2c-aca5-694b40a77c52' \
+     -H 'Accept: */*'
